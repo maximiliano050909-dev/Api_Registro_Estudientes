@@ -1,0 +1,22 @@
+# Entorno virtual (lo tienes en tu proyecto)
+venv/
+
+# Archivos compilados de Python (ya aparecen en tu captura)
+__pycache__/
+*.pyc
+
+# Variables de entorno (lo tienes: .env)
+.env
+
+# Carpeta instance de Flask (también aparece)
+instance/
+
+# VS Code (por si aparece después)
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Base de datos SQLite (si se genera después)
+*.db
